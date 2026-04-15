@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mallikarjuna Reddy Chittepu - Frontend Developer specializing in JavaScript, Node.js, AWS and modern web technologies.">
+    <title>Mallikarjuna Reddy | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo"><span class="logo-text">M</span>allikarjuna</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#philosophy" class="nav-link">Philosophy</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-pattern"></div>
+        <div class="noise-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting animate-fade-up">Hello, I'm</p>
+                    <h1 class="hero-name animate-fade-up delay-1">Mallikarjuna <span class="highlight">Reddy</span></h1>
+                    <div class="hero-title-wrapper animate-fade-up delay-2">
+                        <span class="hero-title">Frontend Developer</span>
+                        <span class="title-separator">&</span>
+                        <span class="hero-title">Cloud Enthusiast</span>
+                    </div>
+                    <p class="hero-tagline animate-fade-up delay-3">
+                        Crafting <span class="typed-text" id="typed-text"></span><span class="cursor">|</span>
+                    </p>
+                    <p class="hero-description animate-fade-up delay-4">
+                        I build scalable, user-centric web applications with clean code and modern technologies.
+                        Passionate about delivering high-quality solutions that make an impact.
+                    </p>
+                    <div class="hero-cta animate-fade-up delay-5">
+                        <a href="#projects" class="btn btn-primary"><span>View My Work</span><i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary"><span>Get In Touch</span></a>
+                    </div>
+                    <div class="hero-social animate-fade-up delay-6">
+                        <a href="https://github.com/Mallikarjuna149" target="_blank" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/mallikarjunareddy-c" target="_blank" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:chittepumallikarjunareddy@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper animate-fade-up delay-2">
+                    <div class="hero-image-container">
+                        <div class="image-glow"></div>
+                        <div class="image-border"></div>
+                        <img src="/malli photo.jpeg" alt="Mallikarjuna Reddy Chittepu" class="hero-image">
+                    </div>
+                    <div class="floating-badge badge-1"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+                    <div class="floating-badge badge-2"><i class="fab fa-aws"></i><span>AWS</span></div>
+                    <div class="floating-badge badge-3"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Introduction</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-lead">I am an aspiring <strong>Software Engineer</strong> and <strong>Frontend Developer</strong> with a passion for building efficient, user-centric web solutions.</p>
+                    <p>My journey is driven by a strong problem-solving mindset and an eagerness to learn new technologies. I specialize in crafting responsive web applications using modern JavaScript, Node.js, and cloud platforms like AWS.</p>
+                    <p>What defines me is my adaptability — I thrive in dynamic development environments and continuously push to deliver high-quality, scalable results that make a real difference.</p>
+                    <div class="about-stats">
+                        <div class="stat-item"><span class="stat-number" data-count="2">0</span><span class="stat-label">Internships</span></div>
+                        <div class="stat-item"><span class="stat-number" data-count="2">0</span><span class="stat-label">Projects</span></div>
+                        <div class="stat-item"><span class="stat-number" data-count="8">0</span><span class="stat-suffix">+</span><span class="stat-label">Technologies</span></div>
+                    </div>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fas fa-code"></i></div>
+                        <h3>Clean Code</h3>
+                        <p>Maintainable, scalable code following best practices and modern standards.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fab fa-aws"></i></div>
+                        <h3>Cloud Ready</h3>
+                        <p>Hands-on experience with AWS EC2, S3, VPC, and secure architectures.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fas fa-users"></i></div>
+                        <h3>Team Player</h3>
+                        <p>Strong collaboration and leadership skills in agile environments.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fas fa-rocket"></i></div>
+                        <h3>Always Growing</h3>
+                        <p>Eager to adopt emerging technologies and tackle new challenges.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-content">
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-java"></i></div><span class="skill-name">Java</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-python"></i></div><span class="skill-name">Python</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="78"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-code"></i></div><span class="skill-name">C++</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="75"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-node-js"></i></div><span class="skill-name">Node.js</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="82"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div><span class="skill-name">SQL</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="80"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fas fa-globe"></i></div>
+                        <h3>Web Technologies</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-html5"></i></div><span class="skill-name">HTML5</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="92"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div><span class="skill-name">CSS3</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-js-square"></i></div><span class="skill-name">JavaScript</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="88"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div><span class="skill-name">Responsive</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="90"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Tools & Cloud</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-git-alt"></i></div><span class="skill-name">Git / GitHub</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fab fa-aws"></i></div><span class="skill-name">AWS</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-code"></i></div><span class="skill-name">VS Code</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="92"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fas fa-server"></i></div><span class="skill-name">SQL Server</span>
+                            <div class="skill-level"><div class="skill-progress" data-progress="78"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Work History</span>
+                <h2 class="section-title">Experience</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Mar 2024 – Jun 2024</span>
+                        <h3>Full Stack Developer Intern</h3>
+                        <span class="timeline-company">ASK Technologies</span>
+                        <ul>
+                            <li>Developed and integrated frontend and backend components for web applications, ensuring smooth data flow.</li>
+                            <li>Built secure authentication systems with proper input validation and session management.</li>
+                            <li>Optimized frontend performance by improving UI responsiveness and reducing load time.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jun 2023 – Jul 2023</span>
+                        <h3>Web Development Intern</h3>
+                        <span class="timeline-company">Academor</span>
+                        <ul>
+                            <li>Created static and responsive web pages using HTML, CSS, and JavaScript focusing on layout and design principles.</li>
+                            <li>Implemented structured layouts ensuring consistency and cross-device compatibility.</li>
+                            <li>Applied core frontend concepts to improve usability, accessibility, and visual design.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Mallikarjuna149" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                        <div class="project-visual"><i class="fas fa-vote-yea"></i></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Blockchain · Security</span>
+                        <h3 class="project-title">Blockchain-Based Secure Voting System</h3>
+                        <p class="project-description">Developed a blockchain-based voting system for secure and transparent elections. Implemented cryptographic hashing for vote validation, data integrity, and duplicate prevention mechanisms.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Blockchain</span><span>Cryptography</span><span>Data Structures</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Mallikarjuna149" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                        <div class="project-visual"><i class="fab fa-aws"></i></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">AWS · Cloud Architecture</span>
+                        <h3 class="project-title">AWS Secure S3 Access via VPC Endpoints</h3>
+                        <p class="project-description">Designed a secure architecture enabling private S3 access using VPC endpoints. Configured VPC, routing tables, and IAM policies to eliminate public internet exposure entirely.</p>
+                        <div class="project-tech">
+                            <span>AWS S3</span><span>VPC</span><span>IAM</span><span>Cloud Security</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-cta">
+                <a href="https://github.com/Mallikarjuna149" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i><span>View All on GitHub</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="certifications" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-aws"></i></div>
+                    <div class="cert-info">
+                        <h3>AWS Cloud – Star Certification</h3>
+                        <p>Amazon Web Services</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-aws"></i></div>
+                    <div class="cert-info">
+                        <h3>AWS Cloud – QIRMS</h3>
+                        <p>Amazon Web Services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy" id="philosophy">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Mindset</span>
+                <h2 class="section-title">Professional Philosophy</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="philosophy-content">
+                <blockquote class="philosophy-quote">"Great software is not just written—it's engineered with purpose, built with precision, and refined through continuous learning."</blockquote>
+                <div class="philosophy-pillars">
+                    <div class="pillar-card">
+                        <div class="pillar-number">01</div>
+                        <h4>Purpose-Driven Development</h4>
+                        <p>Every line of code serves a goal — building solutions that genuinely help users.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-number">02</div>
+                        <h4>Security First</h4>
+                        <p>Robust authentication, secure data flows, and cloud best practices baked in from day one.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-number">03</div>
+                        <h4>Continuous Evolution</h4>
+                        <p>Embracing new technologies and staying ahead of the curve in a fast-moving industry.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Connect</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-lead">I'm open to new opportunities and collaborations. Whether you need a frontend developer or a full-stack contributor — let's connect.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <a href="tel:+919391948086">+91 93473 50386</a>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <a href="mailto:chittepumallikarjunareddy@gmail.com">chittepumallikarjunareddy@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <a href="https://www.linkedin.com/in/mallikarjunareddy-c" target="_blank">linkedin.com/in/mallikarjunareddy-c</a>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-github"></i></div>
+                            <a href="https://github.com/Mallikarjuna149" target="_blank">github.com/Mallikarjuna149</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <div class="cta-card">
+                        <h3>Ready to start?</h3>
+                        <p>Let's discuss how I can contribute to your team and projects.</p>
+                        <a href="https://www.linkedin.com/in/mallikarjunareddy-c" target="_blank" class="btn btn-primary btn-large"><span>Connect on LinkedIn</span><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <span class="footer-logo">Mallikarjuna Reddy</span>
+                <div class="footer-social">
+                    <a href="https://github.com/Mallikarjuna149" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/mallikarjunareddy-c" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:chittepumallikarjunareddy@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; 2026 Mallikarjuna Reddy Chittepu. Crafted with <i class="fas fa-heart"></i> and passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
